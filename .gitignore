@@ -1,0 +1,10 @@
+#Dependencias
+node_modules/
+
+# ide e editores
+.vscode/
+.idea/
+
+#S)
+.DS_Store
+Thumbs.db
