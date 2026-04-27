@@ -7,7 +7,18 @@ on: # como sera o gatilho
       - main  
     paths:
       - 'projeto/**'
-  
+
+  workflow_dispatch: # para rodar manualmente
+    inputs:
+      environment:
+        description: 'Selecione o ambiente de deploy'
+        type: choice
+        required: true
+        default: 'dev'
+        options:
+          - web
+          - mac      
+
 jobs: # trabalho a ser realizado
   informacao_sistema:
     runs-on: ubuntu-lastest
